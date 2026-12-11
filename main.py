@@ -362,3 +362,18 @@ def main():
 
 if __name__ == "__main__":
     main()
+```[span_1](start_span)[span_1](end_span)
+
+---
+
+### 2. `attendance_records.csv` (sample data file)
+
+Isko same folder mein save kar lijiye taaki program run karte hi sample dashboard dikh jaaye[span_2](start_span)[span_2](end_span):
+
+```csv
+code,name,attended,conducted
+2026CSAE100,Computational Thinking,17,20
+2026CSAE101,Digital Design,17,22
+2026MATH102,Calculus,13,20
+ECE101,Basic Electronics,15,21
+BU100,BMI-TREP Foundation,18,20
